@@ -3,7 +3,7 @@
   "extends": [
     "config:recommended"
   ],
-  "engines": { 
+  "constraints": { 
     "node": "26.10.0" 
   }
 }
