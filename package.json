@@ -1,8 +1,8 @@
 {
-  "name": "my-exl-cloudapp",
-  "version": "2.0.0",
+  "name": "bibframe-importer",
+  "version": "0.1.1",
   "description": "",
-  "license": "BSD-3-Clause",
+  "license": "Apache-2.0",
   "private": true,
   "scripts": {
     "start": "eca start"
