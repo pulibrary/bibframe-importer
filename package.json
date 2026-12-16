@@ -1,6 +1,6 @@
 {
   "name": "bibframe-importer",
-  "version": "0.1.1",
+  "version": "1.0.0",
   "description": "",
   "license": "Apache-2.0",
   "private": true,
@@ -20,7 +20,6 @@
     "@angular/platform-browser-dynamic": "18.2.13",
     "@angular/router": "18.2.13",
     "@biesbjerg/ngx-translate-extract-marker": "1.0.0",
-    "@exlibris/eca-components": "^2.0.2",
     "@exlibris/exl-cloudapp-angular-lib": "^2.0.2",
     "@exlibris/exl-cloudapp-base": "^2.0.2",
     "@ngx-translate/core": "16.0.4",
@@ -45,5 +44,10 @@
     "karma-jasmine-html-reporter": "2.3.0",
     "postcss": "8.5.35",
     "typescript": "5.5.4"
+  },
+  "overrides": {
+    "piscina": "^4.9.4",
+    "tar": "^8.0.2",
+    "websocket-driver": "^0.8.3"
   }
 }
